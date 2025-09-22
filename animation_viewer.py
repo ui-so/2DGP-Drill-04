@@ -3,7 +3,7 @@ from pico2d import *
 open_canvas()
 
 grass = load_image('grass.png')
-Tiny_hero = [load_image('Walk.png'), load_image('IDLE.png'),
+Tiny_hero = [load_image('Walk.png'), load_image('Hurt.png'),
              load_image('RunAttack1.png'),load_image('Jump.png'),
              load_image('Death.png')]
 
@@ -14,6 +14,7 @@ def Tiny_hero_Animation(count, num):
         Tiny_hero[num].clip_draw(frame*42,0,42,42,400,120)
         update_canvas()
         delay(0.2)
+    delay(1)
     return num + 1
 
 Image_frame = [6,4,6,8,8]
