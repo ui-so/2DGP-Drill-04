@@ -25,5 +25,4 @@ while True:
     for x in Image_frame:
         num = Tiny_hero_Animation(x,num)
 
-
 close_canvas()
