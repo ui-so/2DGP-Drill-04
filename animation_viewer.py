@@ -8,12 +8,13 @@ Tiny_hero = [load_image('Walk.png'), load_image('Hurt.png'),
              load_image('Death.png')]
 
 def Tiny_hero_Animation(count, num):
-    for frame in range(count):
-        clear_canvas()
-        grass.draw(400,30)
-        Tiny_hero[num].clip_draw(frame*42,0,42,42,400,120)
-        update_canvas()
-        delay(0.2)
+    for cnt in range(0,5):
+        for frame in range(count):
+            clear_canvas()
+            grass.draw(400,30)
+            Tiny_hero[num].clip_draw(frame*42,0,42,42,450,350, 600,600)
+            update_canvas()
+            delay(0.2)
     delay(1)
     return num + 1
 
